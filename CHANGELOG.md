@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.4](https://github.com/Sironite/helm-home-assistant/compare/home-assistant-v3.3.3...home-assistant-v3.3.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update lscr.io/linuxserver/homeassistant docker tag to v2026.12.2 ([#58](https://github.com/Sironite/helm-home-assistant/issues/58)) ([dc1e2ca](https://github.com/Sironite/helm-home-assistant/commit/dc1e2ca647ba73b3140514d92b53b053d0c7ca4f))
+
 ## [3.3.3](https://github.com/Sironite/helm-home-assistant/compare/home-assistant-v3.3.2...home-assistant-v3.3.3) (2026-11-17)
 
 
