@@ -1,7 +1,7 @@
 # home-assistant
 
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/helm-home-assistant)](https://artifacthub.io/packages/search?repo=helm-home-assistant)
-[![Version: 3.3.4](https://img.shields.io/badge/Version-3.3.4-informational?style=flat-square)](https://github.com/Sironite/helm-home-assistant/releases/tag/home-assistant-v3.3.4) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) [![AppVersion: 2026.12.3](https://img.shields.io/badge/AppVersion-2026.12.3-informational?style=flat-square)](https://github.com/home-assistant/core/releases/tag/2026.12.3)
+[![Version: 3.3.5](https://img.shields.io/badge/Version-3.3.5-informational?style=flat-square)](https://github.com/Sironite/helm-home-assistant/releases/tag/home-assistant-v3.3.5) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) [![AppVersion: 2026.12.4](https://img.shields.io/badge/AppVersion-2026.12.4-informational?style=flat-square)](https://github.com/home-assistant/core/releases/tag/2026.12.4)
 
 Home Assistant on Kubernetes with optional code-server addon and Authentik outpost
 
@@ -25,7 +25,7 @@ helm install home-assistant sironite/home-assistant \
 
 ```bash
 helm install home-assistant oci://ghcr.io/sironite/home-assistant \
-  --version 3.3.4 \
+  --version 3.3.5 \
   --namespace home-assistant --create-namespace \
   -f my-values.yaml
 ```
