@@ -288,6 +288,10 @@
             "description": "Home Assistant container image.",
             "type": "object",
             "properties": {
+                "digest": {
+                    "description": "Image digest (`sha256:...`), appended as `tag@digest`. When empty and `tag` and `repository` are left at their defaults, the chart uses the digest of `Chart.appVersion` from its `sironite.github.io/image-digest` annotation.",
+                    "type": "string"
+                },
                 "pullPolicy": {
                     "description": "Image pull policy.",
                     "type": "string"

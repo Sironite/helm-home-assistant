@@ -66,7 +66,7 @@ spec:
       # Home Assistant — LSIO image; s6-overlay starts as root then drops to PUID.
       # capabilities.drop ALL is incompatible with s6-overlay.
       - name: home-assistant
-        image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+        image: {{ include "home-assistant.image" . | quote }}
         imagePullPolicy: {{ .Values.image.pullPolicy }}
         securityContext:
           seccompProfile:

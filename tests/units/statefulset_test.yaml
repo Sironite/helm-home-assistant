@@ -31,6 +31,29 @@ tests:
           path: spec.template.spec.containers[0].image
           pattern: "lscr.io/linuxserver/homeassistant:2026"
 
+  - it: pins the chart's digest when tag and repository are defaults
+    asserts:
+      - matchRegex:
+          path: spec.template.spec.containers[0].image
+          pattern: "^lscr.io/linuxserver/homeassistant:[^@]+@sha256:[a-f0-9]{64}$"
+
+  - it: adds no chart digest to another repository
+    set:
+      image.repository: ghcr.io/home-assistant/home-assistant
+    asserts:
+      - notMatchRegex:
+          path: spec.template.spec.containers[0].image
+          pattern: "@"
+
+  - it: appends an explicit digest
+    set:
+      image.tag: "2026.5.4"
+      image.digest: "sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    asserts:
+      - equal:
+          path: spec.template.spec.containers[0].image
+          value: lscr.io/linuxserver/homeassistant:2026.5.4@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+
   - it: uses explicit image tag when set
     set:
       image.tag: "2026.5.4"

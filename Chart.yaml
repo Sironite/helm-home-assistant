@@ -19,6 +19,8 @@ maintainers:
   - name: sironite
     url: https://github.com/sironite
 annotations:
+  # Digest of lscr.io/linuxserver/homeassistant:<appVersion>; Renovate updates it together with appVersion.
+  sironite.github.io/image-digest: "sha256:641c9527da048a520d9a1c0b541efcb8acdfabca78a95cdfe98aec31e4c6fb66"
   artifacthub.io/category: integration-delivery
   artifacthub.io/license: Apache-2.0
   artifacthub.io/prerelease: "false"
