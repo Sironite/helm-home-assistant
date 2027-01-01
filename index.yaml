@@ -17,9 +17,50 @@ entries:
         - name: Source
           url: https://github.com/sironite/helm-home-assistant
       artifacthub.io/prerelease: "false"
+      sironite.github.io/image-digest: sha256:641c9527da048a520d9a1c0b541efcb8acdfabca78a95cdfe98aec31e4c6fb66
     apiVersion: v2
     appVersion: 2026.12.4
-    created: "2026-12-30T10:57:15.630694347Z"
+    created: "2027-01-01T19:00:00.687845882Z"
+    description: Home Assistant on Kubernetes with optional code-server addon and
+      Authentik outpost
+    digest: 99602a88b32ed2f1ee4b20b1cde8ed8a8256aa94583e74de351fb211c16ed3c7
+    home: https://www.home-assistant.io
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant.png
+    keywords:
+    - home-assistant
+    - smart-home
+    - iot
+    - automation
+    maintainers:
+    - name: sironite
+      url: https://github.com/sironite
+    name: home-assistant
+    sources:
+    - https://github.com/home-assistant/core
+    - https://github.com/sironite/helm-home-assistant
+    type: application
+    urls:
+    - https://sironite.github.io/helm-home-assistant/home-assistant-3.4.0.tgz
+    version: 3.4.0
+  - annotations:
+      artifacthub.io/category: integration-delivery
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Update homeassistant to v2026.8.0
+        - kind: fixed
+          description: Mount coder-only secrets straight to destination, skip config staging
+        - kind: fixed
+          description: CI now syncs Chart.yaml version to the release version before packaging, preventing tag/version drift
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Home Assistant
+          url: https://www.home-assistant.io
+        - name: Source
+          url: https://github.com/sironite/helm-home-assistant
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 2026.12.4
+    created: "2027-01-01T19:00:00.686078062Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 7fcfd52d0bd689564f838d074a0389fa9133d0e2b6dd5da4532358004ae524da
@@ -59,7 +100,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.12.3
-    created: "2026-12-30T10:57:15.629958259Z"
+    created: "2027-01-01T19:00:00.685133994Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 4b1dbafb14ae74fc6e638b99a963eb7c63871fbb9790f00bb1bac4ed9a5805ae
@@ -99,7 +140,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.11.2
-    created: "2026-12-30T10:57:15.629191444Z"
+    created: "2027-01-01T19:00:00.684161232Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: cfd4b1e07deca9a335cb6b51040ed76f275bee0624958dbd3720a409c1c3aea5
@@ -139,7 +180,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.11.0
-    created: "2026-12-30T10:57:15.62827309Z"
+    created: "2027-01-01T19:00:00.683150905Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 4887cb1fb520d17a213e0cba1f1047364a522fbf0e4c63b7e8dafddfd9e0aca5
@@ -179,7 +220,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.11.0
-    created: "2026-12-30T10:57:15.627075867Z"
+    created: "2027-01-01T19:00:00.68210947Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 83453a5b598b92c1c961a08a7c1199486f053bdfffa8d4bacf647da93cf7e98d
@@ -219,7 +260,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.11.0
-    created: "2026-12-30T10:57:15.62496329Z"
+    created: "2027-01-01T19:00:00.681111982Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 80f3ef60deadd93d2a9ecbfa304a59ddfd7279dc12e069c2d6b52ccce0f316ac
@@ -259,7 +300,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.10.1
-    created: "2026-12-30T10:57:15.624181793Z"
+    created: "2027-01-01T19:00:00.679301442Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 85418f1a144e192596cd5f6f70489d05b74943e20c52408801ccd5debd46fe49
@@ -299,7 +340,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.9.1
-    created: "2026-12-30T10:57:15.623514989Z"
+    created: "2027-01-01T19:00:00.678373448Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: c73b4821da4311c8d42e266f16e8b56856ecdbb0e256e50bf1fe0b955d01ee8b
@@ -339,7 +380,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.8.0
-    created: "2026-12-30T10:57:15.622860713Z"
+    created: "2027-01-01T19:00:00.677476762Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 8bfacc8f5bd24233bca9d4f9c527fb88590e318262e174e364ecbec558893c3e
@@ -377,7 +418,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.7.2
-    created: "2026-12-30T10:57:15.622095891Z"
+    created: "2027-01-01T19:00:00.676557671Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: fe972a2788d2b90da7506320ae717a9506e684c7d0a0c5b56451d9cfb52964ab
@@ -415,7 +456,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.7.2
-    created: "2026-12-30T10:57:15.621355977Z"
+    created: "2027-01-01T19:00:00.675641435Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 0d0c11239d2a6315fab97a2115ef98c66e0966536a4a00e36859574ebfc02853
@@ -453,7 +494,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.7.2
-    created: "2026-12-30T10:57:15.620301038Z"
+    created: "2027-01-01T19:00:00.674748864Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: c1a510b61fad60925903a6e002f72eb81d5a044cf7a0acaa8e3237f91b5aa33a
@@ -491,7 +532,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.7.2
-    created: "2026-12-30T10:57:15.6192665Z"
+    created: "2027-01-01T19:00:00.673044529Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: b9ee059739cee603c486b0b16956abbd19ff27b39f64fd679bd26fa0898b82b6
@@ -529,7 +570,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.7.1
-    created: "2026-12-30T10:57:15.61862941Z"
+    created: "2027-01-01T19:00:00.672077496Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: a665411e2cbf5b62e30aeca159442d45bcb0c6931e043478dc17e75fd11812ff
@@ -565,7 +606,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.6.4
-    created: "2026-12-30T10:57:15.618000733Z"
+    created: "2027-01-01T19:00:00.671164695Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 88d2ed36b0409cd8cdf94af15c98f8664d7beb3c4a416158ef1782c581fd6b18
@@ -601,7 +642,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.6.4
-    created: "2026-12-30T10:57:15.61736838Z"
+    created: "2027-01-01T19:00:00.670308178Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 86d3728e5713794ce0554c78d3deedd990f3b5a46b21060a9a239edeaaa9bdd1
@@ -637,7 +678,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.6.4
-    created: "2026-12-30T10:57:15.616729558Z"
+    created: "2027-01-01T19:00:00.669539273Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 9b575d55942adeb15913572bcb7145da15e18b6077f833b8222e8657d1235612
@@ -673,7 +714,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.6.4
-    created: "2026-12-30T10:57:15.616138598Z"
+    created: "2027-01-01T19:00:00.668752592Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: d342ea69e0cd8f702db99a68bf9cf268a442b2b1bf9828af28be29c6055e911f
@@ -709,7 +750,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.6.4
-    created: "2026-12-30T10:57:15.61550276Z"
+    created: "2027-01-01T19:00:00.6679859Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: b26cb69b27746ddfa160e5a814098953a2bde24292714c0bea06d61da83f86b7
@@ -745,7 +786,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.5.1
-    created: "2026-12-30T10:57:15.614836056Z"
+    created: "2027-01-01T19:00:00.664181806Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: 915a74e38d49f99a105c056bc90fbaee62c512163503fd958e9f2a564fb9f180
@@ -780,7 +821,7 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 2026.5.1
-    created: "2026-12-30T10:57:15.613940938Z"
+    created: "2027-01-01T19:00:00.663310597Z"
     description: Home Assistant on Kubernetes with optional code-server addon and
       Authentik outpost
     digest: fb5749525461e3410d6b04125501662dcf2233c8e0219f6b9ec032071755250e
@@ -801,4 +842,4 @@ entries:
     urls:
     - https://sironite.github.io/helm-home-assistant/home-assistant-1.1.2.tgz
     version: 1.1.2
-generated: "2026-12-30T10:57:15.612547539Z"
+generated: "2027-01-01T19:00:00.66232711Z"

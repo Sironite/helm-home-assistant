@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: integration-delivery
+  artifacthub.io/changes: |
+    - kind: changed
+      description: Update homeassistant to v2026.8.0
+    - kind: fixed
+      description: Mount coder-only secrets straight to destination, skip config staging
+    - kind: fixed
+      description: CI now syncs Chart.yaml version to the release version before packaging, preventing tag/version drift
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Home Assistant
+      url: https://www.home-assistant.io
+    - name: Source
+      url: https://github.com/sironite/helm-home-assistant
+  artifacthub.io/prerelease: "false"
+  sironite.github.io/image-digest: sha256:641c9527da048a520d9a1c0b541efcb8acdfabca78a95cdfe98aec31e4c6fb66
+apiVersion: v2
+appVersion: 2026.12.4
+description: Home Assistant on Kubernetes with optional code-server addon and Authentik
+  outpost
+home: https://www.home-assistant.io
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant.png
+keywords:
+- - home-assistant
+- - smart-home
+- - iot
+- - automation
+maintainers:
+- - name: sironite
+  url: https://github.com/sironite
+name: home-assistant
+sources:
+- - https://github.com/home-assistant/core
+- - https://github.com/sironite/helm-home-assistant
+type: application
+version: 3.4.0
+
+...
+files:
+  home-assistant-3.4.0.tgz: sha256:99602a88b32ed2f1ee4b20b1cde8ed8a8256aa94583e74de351fb211c16ed3c7
+
+-----BEGIN PGP SIGNATURE-----
+
+wrsEARYKAG0Fgms397AJEJGS1fu6+TAiRRQAAAAAABwAIHNhbHRAbm90YXRpb25z
+Lm9wZW5wZ3Bqcy5vcmdVcQCGvXFEoxzoWCV7yXXqOnfusb2jWPR3WrWxnZZ6txYh
+BNxo1ll5fY7SMucbq5GS1fu6+TAiAAC9rgEA5JVLuFokxdd/2ncAHhOGmdnCSwC8
+Yab3oeHidjtr1S8BAJi/AXSM7/6adc60eEHQeplILvmonoEwgmTDLO5fHvgP
+-----END PGP SIGNATURE-----
