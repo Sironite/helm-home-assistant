@@ -1,7 +1,7 @@
 # home-assistant
 
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/helm-home-assistant)](https://artifacthub.io/packages/search?repo=helm-home-assistant)
-[![Version: 3.3.5](https://img.shields.io/badge/Version-3.3.5-informational?style=flat-square)](https://github.com/Sironite/helm-home-assistant/releases/tag/home-assistant-v3.3.5) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) [![AppVersion: 2026.12.4](https://img.shields.io/badge/AppVersion-2026.12.4-informational?style=flat-square)](https://github.com/home-assistant/core/releases/tag/2026.12.4)
+[![Version: 3.4.0](https://img.shields.io/badge/Version-3.4.0-informational?style=flat-square)](https://github.com/Sironite/helm-home-assistant/releases/tag/home-assistant-v3.4.0) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) [![AppVersion: 2026.12.4](https://img.shields.io/badge/AppVersion-2026.12.4-informational?style=flat-square)](https://github.com/home-assistant/core/releases/tag/2026.12.4)
 
 Home Assistant on Kubernetes with optional code-server addon and Authentik outpost
 
@@ -25,7 +25,7 @@ helm install home-assistant sironite/home-assistant \
 
 ```bash
 helm install home-assistant oci://ghcr.io/sironite/home-assistant \
-  --version 3.3.5 \
+  --version 3.4.0 \
   --namespace home-assistant --create-namespace \
   -f my-values.yaml
 ```
@@ -287,7 +287,8 @@ Both `networkPolicy.cilium` and `networkPolicy.kubernetes` share the same namesp
 | fullnameOverride | string | `""` | Override the full resource name prefix. |
 | hostNetwork | bool | `false` | Enable host network access. Required for mDNS device discovery (Hue, Chromecast, SSDP, Zigbee, etc.). When enabled, the namespace PSS label is automatically set to `privileged`. |
 | httproutes | list | `[]` | Gateway API `HTTPRoute` resources. Requires [Gateway API CRDs](https://gateway-api.sigs.k8s.io). |
-| image | object | `{"pullPolicy":"IfNotPresent","repository":"lscr.io/linuxserver/homeassistant","tag":""}` | Home Assistant container image. |
+| image | object | `{"digest":"","pullPolicy":"IfNotPresent","repository":"lscr.io/linuxserver/homeassistant","tag":""}` | Home Assistant container image. |
+| image.digest | string | `""` | Image digest (`sha256:...`), appended as `tag@digest`. When empty and `tag` and `repository` are left at their defaults, the chart uses the digest of `Chart.appVersion` from its `sironite.github.io/image-digest` annotation. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy. |
 | image.repository | string | `"lscr.io/linuxserver/homeassistant"` | Image repository. |
 | image.tag | string | `""` | Image tag. Defaults to `Chart.appVersion` when empty. |
