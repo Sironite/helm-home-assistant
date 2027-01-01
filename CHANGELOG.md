@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.4.0](https://github.com/Sironite/helm-home-assistant/compare/home-assistant-v3.3.5...home-assistant-v3.4.0) (2027-01-01)
+
+
+### Features
+
+* pin the default image to its digest ([#65](https://github.com/Sironite/helm-home-assistant/issues/65)) ([bcf4f69](https://github.com/Sironite/helm-home-assistant/commit/bcf4f69516e3466fd1e73b9414fa8dca337ef995))
+
 ## [3.3.5](https://github.com/Sironite/helm-home-assistant/compare/home-assistant-v3.3.4...home-assistant-v3.3.5) (2026-12-30)
 
 
