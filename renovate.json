@@ -13,7 +13,7 @@
         "^Chart\\.yaml$"
       ],
       "matchStrings": [
-        "appVersion: \"(?<currentValue>[^\"]+)\""
+        "appVersion: \"(?<currentValue>[^\"]+)\"[\\s\\S]*?sironite\\.github\\.io/image-digest: \"(?<currentDigest>sha256:[a-f0-9]+)\""
       ],
       "datasourceTemplate": "docker",
       "depNameTemplate": "lscr.io/linuxserver/homeassistant"
